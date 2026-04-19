@@ -1,0 +1,72 @@
+.footer {
+  background-color: #f5f5f5;
+  padding: 60px 40px 20px;
+  color: #333;
+  font-size: 14px;
+}
+
+/* GRID */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* TITRES */
+.footer h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* LIENS */
+.footer p {
+  margin: 6px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer p:hover {
+  color: #d96f32;
+}
+
+/* RESEAUX */
+.socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.socials span {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socials span:hover {
+  transform: scale(1.2);
+}
+
+/* BAS */
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.socials svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socials svg:hover {
+  transform: scale(1.1);
+}
